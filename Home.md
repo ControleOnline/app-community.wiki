@@ -1,1 +1,79 @@
-Welcome to the app-community wiki!
+# App-Home
+
+<p align="center">
+  <img src="https://www.controleonline.com/wp-content/uploads/2018/09/logo_cc_sembranco.svg" alt="Controle Online" width="320" />
+</p>
+
+<p align="center">
+  <a href="https://www.controleonline.com/">
+    <img src="https://img.shields.io/badge/Site%20institucional-controleonline.com.br-0B6B3A?style=for-the-badge" alt="Site institucional" />
+  </a>
+  <a href="https://github.com/sponsors/controleonline">
+    <img src="https://img.shields.io/badge/Doa%C3%A7%C3%A3o-GitHub%20Sponsors-FF5E3A?style=for-the-badge" alt="Doação" />
+  </a>
+  <a href="https://github.com/ControleOnline/api-community/wiki">
+    <img src="https://img.shields.io/badge/API%20wiki-hub%20do%20backend-5C4D7D?style=for-the-badge" alt="API wiki" />
+  </a>
+</p>
+
+## Home do app-community
+
+Esta wiki é a porta de entrada técnica do `app-community`.
+
+### Acesso rápido
+
+| Destino | Link |
+| --- | --- |
+| Site institucional | https://www.controleonline.com/ |
+| Doação | https://github.com/sponsors/controleonline |
+| Projeto pai | https://github.com/ControleOnline/app-community |
+| Wiki da API | https://github.com/ControleOnline/api-community/wiki |
+| read.me | https://read.me/ |
+| Linkra | https://linkra.co/ |
+
+## Submódulos do app
+
+Use esta wiki como home padrão para todos os submódulos do `app-community`.
+
+- `ui-manager`
+- `ui-crm`
+- `ui-shop`
+- `ui-orders`
+- `ui-logistic`
+- `ui-ppc`
+- `ui-products`
+- `ui-people`
+- `ui-users`
+- `ui-accounting`
+- `ui-config`
+- `ui-dashboard`
+- `ui-support`
+- `ui-login`
+- `ui-layout`
+- `ui-common`
+- `ui-default`
+- `ui-translate`
+- `ui-employee`
+- `ui-providers`
+- `ui-professionals`
+- `ui-tasks`
+- `ui-ead`
+- `ui-contracts`
+- `ui-carrier`
+- `ui-customers`
+- `ui-report`
+- `ui-legacy`
+
+## Padrão visual
+
+Toda wiki de submódulo deve manter a mesma abertura:
+
+1. logo institucional
+2. botões de doação e site
+3. resumo do propósito do submódulo
+4. links de instalação e uso
+5. contratos, integrações e troubleshooting
+
+## Template
+
+Use [Template-Home-Submodulo](Template-Home-Submodulo) para criar novas páginas-base de submódulo.
