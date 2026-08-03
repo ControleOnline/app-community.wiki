@@ -39,34 +39,34 @@ Esta wiki é a porta de entrada técnica do `app-community`.
 
 Use esta wiki como home padrão para todos os submódulos do `app-community`.
 
-- `ui-manager`
-- `ui-crm`
-- `ui-shop`
-- `ui-orders`
-- `ui-logistic`
-- `ui-ppc`
-- `ui-products`
-- `ui-people`
-- `ui-users`
-- `ui-accounting`
-- `ui-config`
-- `ui-dashboard`
-- `ui-support`
-- `ui-login`
-- `ui-layout`
-- `ui-common`
-- `ui-default`
-- `ui-translate`
-- `ui-employee`
-- `ui-providers`
-- `ui-professionals`
-- `ui-tasks`
-- `ui-ead`
-- `ui-contracts`
-- `ui-carrier`
-- `ui-customers`
-- `ui-report`
-- `ui-legacy`
+- [ui-manager](ui-manager)
+- [ui-crm](ui-crm)
+- [ui-shop](ui-shop)
+- [ui-orders](ui-orders)
+- [ui-logistic](ui-logistic)
+- [ui-ppc](ui-ppc)
+- [ui-products](ui-products)
+- [ui-people](ui-people)
+- [ui-users](ui-users)
+- [ui-accounting](ui-accounting)
+- [ui-config](ui-config)
+- [ui-dashboard](ui-dashboard)
+- [ui-support](ui-support)
+- [ui-login](ui-login)
+- [ui-layout](ui-layout)
+- [ui-common](ui-common)
+- [ui-default](ui-default)
+- [ui-translate](ui-translate)
+- [ui-employee](ui-employee)
+- [ui-providers](ui-providers)
+- [ui-professionals](ui-professionals)
+- [ui-tasks](ui-tasks)
+- [ui-ead](ui-ead)
+- [ui-contracts](ui-contracts)
+- [ui-carrier](ui-carrier)
+- [ui-customers](ui-customers)
+- [ui-report](ui-report)
+- [ui-legacy](ui-legacy)
 
 ## Padrão visual
 
