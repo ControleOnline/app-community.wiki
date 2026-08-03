@@ -14,6 +14,9 @@
   <a href="https://github.com/ControleOnline/api-community/wiki">
     <img src="https://img.shields.io/badge/API%20wiki-hub%20do%20backend-5C4D7D?style=for-the-badge" alt="API wiki" />
   </a>
+  <a href="https://ajuda.controleonline.com/">
+    <img src="https://img.shields.io/badge/Documenta%C3%A7%C3%A3o%20para%20clientes-ajuda.controleonline.com-2F855A?style=for-the-badge" alt="Documentação para clientes" />
+  </a>
 </p>
 
 ## Home do app-community
@@ -28,6 +31,7 @@ Esta wiki é a porta de entrada técnica do `app-community`.
 | Doação | https://github.com/sponsors/controleonline |
 | Projeto pai | https://github.com/ControleOnline/app-community |
 | Wiki da API | https://github.com/ControleOnline/api-community/wiki |
+| Documentação para clientes | https://ajuda.controleonline.com/ |
 | read.me | https://read.me/ |
 | Linkra | https://linkra.co/ |
 
