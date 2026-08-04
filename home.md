@@ -81,3 +81,7 @@ Toda wiki de submódulo deve manter a mesma abertura:
 ## Template
 
 Use [Template-Home-Submodulo](Template-Home-Submodulo) para criar novas páginas-base de submódulo.
+
+## README migrado do repositorio
+
+- [README](README)
