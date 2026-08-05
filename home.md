@@ -85,3 +85,15 @@ Use [Template-Home-Submodulo](Template-Home-Submodulo) para criar novas páginas
 ## README migrado do repositorio
 
 - [README](README)
+
+## Fluxos transversais (documentação técnica)
+
+Fluxos que atravessam mais de um submódulo. Comece pelo módulo dono da entrada e siga os links cruzados.
+
+### Comercial / CRM
+
+| Fluxo | Entrada |
+| --- | --- |
+| Cliente × Vendedor (vínculo e permissões) | https://github.com/ControleOnline/ui-crm/wiki/Cliente-Vendedor-Vinculo-e-Permissoes |
+
+Módulos do fluxo: `ui-crm` → `ui-customers` → `api-platform-people`
