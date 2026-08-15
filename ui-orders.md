@@ -15,3 +15,7 @@ Home base da wiki tecnica do submodulo `ui-orders`.
 - [App-Home](Home)
 - [API-Home](https://github.com/ControleOnline/api-community/wiki)
 - [Documentação para clientes](https://ajuda.controleonline.com/)
+
+## Documentação técnica do módulo
+
+- [Customização recursiva / árvore Cart](https://github.com/ControleOnline/ui-products/wiki/Customizacao-Recursiva-Produtos) (wiki canônica `ui-products`)
