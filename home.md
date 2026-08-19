@@ -35,6 +35,12 @@ Esta wiki é a porta de entrada técnica do `app-community`.
 | read.me | https://read.me/ |
 | Linkra | https://linkra.co/ |
 
+## Ambiente de desenvolvimento e CI
+
+| Página | O que documenta |
+| --- | --- |
+| [CI e runtime Node](ci-node-runtime) | Versão Node 20 obrigatória; alinhamento Scrutinizer e workflows |
+
 ## Submódulos do app
 
 Use esta wiki como home padrão para todos os submódulos do `app-community`.
