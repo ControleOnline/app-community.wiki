@@ -15,3 +15,7 @@ Home base da wiki tecnica do submodulo `ui-products`.
 - [App-Home](Home)
 - [API-Home](https://github.com/ControleOnline/api-community/wiki)
 - [Documentação para clientes](https://ajuda.controleonline.com/)
+
+## Documentação técnica do módulo
+
+- [Customização recursiva de produtos](https://github.com/ControleOnline/ui-products/wiki/Customizacao-Recursiva-Produtos) (wiki `ui-products`)

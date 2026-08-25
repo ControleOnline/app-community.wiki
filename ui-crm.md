@@ -15,3 +15,8 @@ Home base da wiki tecnica do submodulo `ui-crm`.
 - [App-Home](Home)
 - [API-Home](https://github.com/ControleOnline/api-community/wiki)
 - [Documentação para clientes](https://ajuda.controleonline.com/)
+
+## Documentação técnica do módulo
+
+- [Oportunidades — estado vazio e filtros](https://github.com/ControleOnline/ui-crm/wiki/Oportunidades-Estado-Vazio-e-Filtros) (wiki `ui-crm`)
+- [Cliente × Vendedor — vínculo e permissões](https://github.com/ControleOnline/ui-crm/wiki/Cliente-Vendedor-Vinculo-e-Permissoes)

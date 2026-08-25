@@ -15,3 +15,9 @@ Home base da wiki tecnica do submodulo `ui-orders`.
 - [App-Home](Home)
 - [API-Home](https://github.com/ControleOnline/api-community/wiki)
 - [Documentação para clientes](https://ajuda.controleonline.com/)
+
+## Documentação técnica do módulo
+
+- [Order History — Criar fatura](https://github.com/ControleOnline/ui-orders/wiki/OrderHistory-Criar-Fatura) (`app-community#329`)
+
+- [Customização recursiva / árvore Cart](https://github.com/ControleOnline/ui-products/wiki/Customizacao-Recursiva-Produtos) (wiki canônica `ui-products`)

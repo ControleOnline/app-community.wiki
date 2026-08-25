@@ -35,6 +35,13 @@ Esta wiki é a porta de entrada técnica do `app-community`.
 | read.me | https://read.me/ |
 | Linkra | https://linkra.co/ |
 
+## Ambiente de desenvolvimento e CI
+
+| Página | O que documenta |
+| --- | --- |
+| [CI e runtime Node](ci-node-runtime) | Versão Node 20 obrigatória; alinhamento Scrutinizer e workflows |
+| [Smoke Test Flows](Smoke-Test-Flows) | Fluxos de negócio dos smokes e gate de prints por etapa para QA |
+
 ## Submódulos do app
 
 Use esta wiki como home padrão para todos os submódulos do `app-community`.
@@ -85,3 +92,15 @@ Use [Template-Home-Submodulo](Template-Home-Submodulo) para criar novas páginas
 ## README migrado do repositorio
 
 - [README](README)
+
+## Fluxos transversais (documentação técnica)
+
+Fluxos que atravessam mais de um submódulo. Comece pelo módulo dono da entrada e siga os links cruzados.
+
+### Comercial / CRM
+
+| Fluxo | Entrada |
+| --- | --- |
+| Cliente × Vendedor (vínculo e permissões) | https://github.com/ControleOnline/ui-crm/wiki/Cliente-Vendedor-Vinculo-e-Permissoes |
+
+Módulos do fluxo: `ui-crm` → `ui-customers` → `api-platform-people`
