@@ -40,6 +40,7 @@ Esta wiki é a porta de entrada técnica do `app-community`.
 | Página | O que documenta |
 | --- | --- |
 | [CI e runtime Node](ci-node-runtime) | Versão Node 20 obrigatória; alinhamento Scrutinizer e workflows |
+| [Production deploy gate](production-deploy-gate) | Job 1.5 · Require staging checks: exact/ancestor/fallback antes de publicar master |
 
 ## Submódulos do app
 
