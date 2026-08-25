@@ -40,6 +40,7 @@ Esta wiki é a porta de entrada técnica do `app-community`.
 | Página | O que documenta |
 | --- | --- |
 | [CI e runtime Node](ci-node-runtime) | Versão Node 20 obrigatória; alinhamento Scrutinizer e workflows |
+| [Smoke Test Flows](Smoke-Test-Flows) | Fluxos de negócio dos smokes e gate de prints por etapa para QA |
 
 ## Submódulos do app
 

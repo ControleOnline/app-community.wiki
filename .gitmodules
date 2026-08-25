@@ -1,0 +1,90 @@
+[submodule "modules/accounting"]
+	path = modules/accounting
+	url = https://github.com/ControleOnline/ui-accounting.wiki.git
+[submodule "modules/carrier"]
+	path = modules/carrier
+	url = https://github.com/ControleOnline/ui-carrier.wiki.git
+[submodule "modules/common"]
+	path = modules/common
+	url = https://github.com/ControleOnline/ui-common.wiki.git
+[submodule "modules/config"]
+	path = modules/config
+	url = https://github.com/ControleOnline/ui-config.wiki.git
+[submodule "modules/contracts"]
+	path = modules/contracts
+	url = https://github.com/ControleOnline/ui-contracts.wiki.git
+[submodule "modules/crm"]
+	path = modules/crm
+	url = https://github.com/ControleOnline/ui-crm.wiki.git
+[submodule "modules/customers"]
+	path = modules/customers
+	url = https://github.com/ControleOnline/ui-customers.wiki.git
+[submodule "modules/default"]
+	path = modules/default
+	url = https://github.com/ControleOnline/ui-default.wiki.git
+[submodule "modules/ead"]
+	path = modules/ead
+	url = https://github.com/ControleOnline/ui-ead.wiki.git
+[submodule "modules/employee"]
+	path = modules/employee
+	url = https://github.com/ControleOnline/ui-employee.wiki.git
+[submodule "modules/financial"]
+	path = modules/financial
+	url = https://github.com/ControleOnline/ui-financial.wiki.git
+[submodule "modules/layout"]
+	path = modules/layout
+	url = https://github.com/ControleOnline/ui-layout.wiki.git
+[submodule "modules/legacy"]
+	path = modules/legacy
+	url = https://github.com/ControleOnline/ui-legacy.wiki.git
+[submodule "modules/login"]
+	path = modules/login
+	url = https://github.com/ControleOnline/ui-login.wiki.git
+[submodule "modules/logistic"]
+	path = modules/logistic
+	url = https://github.com/ControleOnline/ui-logistic.wiki.git
+[submodule "modules/manager"]
+	path = modules/manager
+	url = https://github.com/ControleOnline/ui-manager.wiki.git
+[submodule "modules/orders"]
+	path = modules/orders
+	url = https://github.com/ControleOnline/ui-orders.wiki.git
+[submodule "modules/pcp"]
+	path = modules/pcp
+	url = https://github.com/ControleOnline/ui-pcp.wiki.git
+[submodule "modules/people"]
+	path = modules/people
+	url = https://github.com/ControleOnline/ui-people.wiki.git
+[submodule "modules/ppc"]
+	path = modules/ppc
+	url = https://github.com/ControleOnline/ui-ppc.wiki.git
+[submodule "modules/products"]
+	path = modules/products
+	url = https://github.com/ControleOnline/ui-products.wiki.git
+[submodule "modules/professionals"]
+	path = modules/professionals
+	url = https://github.com/ControleOnline/ui-professionals.wiki.git
+[submodule "modules/providers"]
+	path = modules/providers
+	url = https://github.com/ControleOnline/ui-providers.wiki.git
+[submodule "modules/report"]
+	path = modules/report
+	url = https://github.com/ControleOnline/ui-report.wiki.git
+[submodule "modules/shop"]
+	path = modules/shop
+	url = https://github.com/ControleOnline/ui-shop.wiki.git
+[submodule "modules/support"]
+	path = modules/support
+	url = https://github.com/ControleOnline/ui-support.wiki.git
+[submodule "modules/tasks"]
+	path = modules/tasks
+	url = https://github.com/ControleOnline/ui-tasks.wiki.git
+[submodule "modules/tests"]
+	path = modules/tests
+	url = https://github.com/ControleOnline/ui-tests.wiki.git
+[submodule "modules/translate"]
+	path = modules/translate
+	url = https://github.com/ControleOnline/ui-translate.wiki.git
+[submodule "modules/users"]
+	path = modules/users
+	url = https://github.com/ControleOnline/ui-users.wiki.git
