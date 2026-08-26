@@ -125,6 +125,17 @@ Exemplos de smoke E2E amarrados ao flowchart admin **id=1** (Venda / produção)
 | Gate flowcharts admin + flowchartIds | https://github.com/ControleOnline/agents-mcp/issues/177 |
 | Programa E2E flowchart 1 (Venda/produção) | [Flowchart-1-Venda-Producao-E2E-Smokes](Flowchart-1-Venda-Producao-E2E-Smokes) · [app-community#601](https://github.com/ControleOnline/app-community/issues/601) |
 
+
+## Jornadas flowchart 1 (admin sales-production)
+
+Documentação técnica das jornadas E2E ligadas ao [flowchart admin #1](https://admin.controleonline.com/admin/flowcharts/1) (programa [app-community#601](https://github.com/ControleOnline/app-community/issues/601)).
+
+| Jornada | Módulo / página | Issue |
+| --- | --- | --- |
+| Single product balcão/prepaid → Ready | [ui-orders · Flowchart 1 prepaid](https://github.com/ControleOnline/ui-orders/wiki/Flowchart-1-Single-Product-Prepaid) | [#603](https://github.com/ControleOnline/app-community/issues/603) |
+
+Cada jornada declara `flowchartIds: [1]` + `fluxo:` do catálogo acima e gera prints por etapa (gate agents-mcp#177).
+
 ## Fora de escopo desta página
 
 - Implementação dos arquivos de teste (Playwright, etc.) nos repositórios de produto.

@@ -19,6 +19,7 @@ Home base da wiki tecnica do submodulo `ui-orders`.
 ## Documentação técnica do módulo
 
 - [Order History — Criar fatura](https://github.com/ControleOnline/ui-orders/wiki/OrderHistory-Criar-Fatura) (`app-community#329`)
+- [Flowchart 1 — Single product prepaid até Ready](https://github.com/ControleOnline/ui-orders/wiki/Flowchart-1-Single-Product-Prepaid) (`app-community#603`, `fluxo: compra-fluxo`, `flowchartIds: [1]`)
 
 - [LinkedOrderSettlement — Mesa com múltiplas comandas](https://github.com/ControleOnline/ui-orders/wiki/LinkedOrderSettlement-Mesa-Comandas) (`app-community#605`)
 
