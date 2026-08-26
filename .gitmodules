@@ -49,9 +49,6 @@
 [submodule "modules/orders"]
 	path = modules/orders
 	url = https://github.com/ControleOnline/ui-orders.wiki.git
-[submodule "modules/pcp"]
-	path = modules/pcp
-	url = https://github.com/ControleOnline/ui-pcp.wiki.git
 [submodule "modules/people"]
 	path = modules/people
 	url = https://github.com/ControleOnline/ui-people.wiki.git
