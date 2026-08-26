@@ -2,6 +2,7 @@
 * [Template de submódulo](Template-Home-Submodulo)
 * [CI e runtime Node](ci-node-runtime)
 * [Production deploy gate](production-deploy-gate)
+* [Cielo PDV version/versionCode](cielo-pdv-deploy-versioning)
 * [Smoke Test Flows](Smoke-Test-Flows)
 
 ## Wiki da API
