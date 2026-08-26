@@ -35,6 +35,14 @@ Esta wiki é a porta de entrada técnica do `app-community`.
 | read.me | https://read.me/ |
 | Linkra | https://linkra.co/ |
 
+## Qualidade e smoke tests
+
+| Página | O que documenta |
+| --- | --- |
+| [Smoke Test Flows](Smoke-Test-Flows) | Catálogo canônico de fluxos de negócio (`fluxo: <id>`), gate de evidência visual completa (prints por etapa) e regras de uso para QA/Developer |
+
+Espelho da skill: [agents-mcp smoke-test-flows.md](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/smoke-test-flows.md).
+
 ## Ambiente de desenvolvimento e CI
 
 | Página | O que documenta |
