@@ -53,6 +53,18 @@ Cada filha referencia a pai `#601` e o flowchart `id=1` (salvo quando o smoke ta
 
 Status de dual-gate e merges evoluem nas issues; esta página descreve o **contrato** e o mapeamento estável ao diagrama, não o changelog de cada PR.
 
+### Gate own delivery (#610)
+
+Módulo `ui-logistic`, helper `ownDeliveryHandoff.js`:
+
+- Não abre **ON DELIVERY** antes do pedido de venda `ready`.
+- Só provider próprio (`delivery` / `own` / `internal` / `nossa`); exclui marketplace (`ifood` / `food99` / `99food`).
+- Cobrança na entrega só com política `on_delivery` / `pay_at_delivery` / `pay_at_exit_or_delivery` (e equivalentes) **e** invoice em aberto.
+- Smoke: `own-delivery-charge.spec.js`; prints: ready → escolha delivery nossa → lista delivery → cobrança → closed.
+- Wiki do módulo: [Own Delivery Handoff](https://github.com/ControleOnline/ui-logistic/wiki/Own-Delivery-Handoff).
+
+
+
 ## Evidência e manifesto
 
 Todo smoke de UI do programa deve:
