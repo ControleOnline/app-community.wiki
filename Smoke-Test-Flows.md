@@ -121,3 +121,16 @@ Cada módulo deve documentar o que **faz** e o que **não deve assumir** na vis�
 - Implementação dos arquivos de teste (Playwright, etc.) nos repositórios de produto.
 - Runners, workflows de CI ou inventário completo de arquivos de teste.
 - Alteração do catálogo sem solicitação humana.
+
+
+## Helpers reutilizáveis — `device-configuracao`
+
+Biblioteca de smoke (login ADMIN + DeviceConfig PDV/DISPLAY/PRINT + troca de app) usada como pré-condição das jornadas do **flowchart 1**.
+
+Documentação técnica completa: **[Smoke helpers — device-configuracao](Smoke-Helpers-Device-Configuracao)**.
+
+- Código: `ui-tests` `src/tests/helpers/adminDeviceFlow.js` (+ `adminLogin`, `deviceConfig`, `switchApp`, `smokeCredentials`, `smokeEvidence`).
+- Spec isolado: `ui-tests` `src/tests/browser/admin/device-configuracao.spec.js`.
+- Manifesto: `flowchartIds: [1]`, `fluxo: device-configuracao`, prints: login → lista-devices → pdv/display/print salvos → app-pos-aberto.
+- Issue: [app-community#602](https://github.com/ControleOnline/app-community/issues/602).
+

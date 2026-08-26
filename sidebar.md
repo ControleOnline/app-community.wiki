@@ -4,6 +4,7 @@
 * [Production deploy gate](production-deploy-gate)
 * [Cielo PDV version/versionCode](cielo-pdv-deploy-versioning)
 * [Smoke Test Flows](Smoke-Test-Flows)
+* [Smoke helpers device-configuracao](Smoke-Helpers-Device-Configuracao)
 
 ## Wiki da API
 
