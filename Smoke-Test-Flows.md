@@ -27,6 +27,29 @@ Falta de prints por etapa, prints que não permitem reconstruir a jornada ou smo
 
 Relação com qualidade de código: [code-quality.md](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/code-quality.md) — evidência parcial bloqueia QA; manifesto deve permitir reconstruir a jornada.
 
+
+## Flowcharts publicados no admin (vínculo operacional)
+
+O catálogo de fluxos de negócio **não substitui** os flowcharts do tenant admin. Soma-se a eles.
+
+Antes de dar `agent:qa:accepted` em smoke de UI dos produtos **POS, SHOP, PPC, DELIVERY, CHECKOUT ou MANAGER**, o QA **deve ler** os flowcharts habilitados:
+
+1. `GET https://api.controleonline.com/flowcharts` (e `/flowcharts/{id}` quando precisar do diagrama).
+2. Headers permitidos (token **nunca** no git): `api-token` e `app-domain: admin.controleonline.com`.
+3. Credencial: Drive `admin-api.json` (pasta de credenciais do ecossistema). **Não** colar o token em issue, PR, wiki ou arquivo versionado.
+4. UI de conferência: `https://admin.controleonline.com/admin/flowcharts/{id}`.
+
+O smoke só é aceito se:
+
+- declarar um ou mais `flowchartIds` **existentes e `enabled`** no admin;
+- tiver prints/screenshot de cada etapa relevante da jornada daquele flowchart;
+- continuar declarando `fluxo: <id>` deste catálogo (não substitui, soma).
+
+Smoke órfão (`fluxo: outros` **sem** `flowchartId` válido) em entrega de UI desses produtos **bloqueia** aceite. O comentário de recusa do QA deve citar **falta de flowchart** ou **falta de print por etapa**.
+
+Fonte canônica da regra: [smoke-test-flows.md](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/smoke-test-flows.md) · [qa/agent.md](https://github.com/ControleOnline/agents-mcp/blob/master/agents/roles/qa/agent.md) · issue [agents-mcp#177](https://github.com/ControleOnline/agents-mcp/issues/177).
+
+
 ## Catálogo oficial
 
 | id | ator principal | nome |
@@ -90,7 +113,8 @@ Cada módulo deve documentar o que **faz** e o que **não deve assumir** na vis�
 | code-quality | https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/code-quality.md |
 | Papel QA | https://github.com/ControleOnline/agents-mcp/blob/master/agents/roles/qa/agent.md |
 | Wiki API — Fluxos de Smoke | https://github.com/ControleOnline/api-community/wiki/Fluxos-de-Smoke |
-| Issue de origem (hotfix) | https://github.com/ControleOnline/agents-mcp/issues/175 |
+| Issue de origem (hotfix visual) | https://github.com/ControleOnline/agents-mcp/issues/175 |
+| Gate flowcharts admin + flowchartIds | https://github.com/ControleOnline/agents-mcp/issues/177 |
 
 ## Fora de escopo desta página
 
