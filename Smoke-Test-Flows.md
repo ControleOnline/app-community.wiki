@@ -115,6 +115,7 @@ Cada módulo deve documentar o que **faz** e o que **não deve assumir** na vis�
 | Wiki API — Fluxos de Smoke | https://github.com/ControleOnline/api-community/wiki/Fluxos-de-Smoke |
 | Issue de origem (hotfix visual) | https://github.com/ControleOnline/agents-mcp/issues/175 |
 | Gate flowcharts admin + flowchartIds | https://github.com/ControleOnline/agents-mcp/issues/177 |
+| Programa E2E flowchart 1 (Venda/produção) | [Flowchart-1-Venda-Producao-E2E-Smokes](Flowchart-1-Venda-Producao-E2E-Smokes) · [app-community#601](https://github.com/ControleOnline/app-community/issues/601) |
 
 ## Fora de escopo desta página
 

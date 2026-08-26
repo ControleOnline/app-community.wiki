@@ -5,6 +5,7 @@
 * [Cielo PDV version/versionCode](cielo-pdv-deploy-versioning)
 * [Smoke Test Flows](Smoke-Test-Flows)
 * [Smoke helpers device-configuracao](Smoke-Helpers-Device-Configuracao)
+* [Flowchart 1 — Venda / produção E2E](Flowchart-1-Venda-Producao-E2E-Smokes)
 
 ## Wiki da API
 
