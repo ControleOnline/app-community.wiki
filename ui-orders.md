@@ -20,4 +20,6 @@ Home base da wiki tecnica do submodulo `ui-orders`.
 
 - [Order History — Criar fatura](https://github.com/ControleOnline/ui-orders/wiki/OrderHistory-Criar-Fatura) (`app-community#329`)
 
+- [LinkedOrderSettlement — Mesa com múltiplas comandas](https://github.com/ControleOnline/ui-orders/wiki/LinkedOrderSettlement-Mesa-Comandas) (`app-community#605`)
+
 - [Customização recursiva / árvore Cart](https://github.com/ControleOnline/ui-products/wiki/Customizacao-Recursiva-Produtos) (wiki canônica `ui-products`)

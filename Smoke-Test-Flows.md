@@ -105,6 +105,14 @@ Cada módulo deve documentar o que **faz** e o que **não deve assumir** na vis�
 | `scripts/run-browser-smokes.cjs` | runner |
 | `scripts/validate-smoke-flow-catalog.cjs` | validação do catálogo local vs canônico |
 
+## Suites de referência (flowchart 1)
+
+Exemplos de smoke E2E amarrados ao flowchart admin **id=1** (Venda / produção):
+
+| Suite | Módulo | Issue | Contrato documentado |
+| --- | --- | --- | --- |
+| `flowchart1WaiterTabs` (mesa + ≥2 comandas → settlement → Ready) | `ui-orders` | [#605](https://github.com/ControleOnline/app-community/issues/605) | [LinkedOrderSettlement — Mesa com múltiplas comandas](https://github.com/ControleOnline/ui-orders/wiki/LinkedOrderSettlement-Mesa-Comandas) |
+
 ## Links relacionados
 
 | Destino | URL |
