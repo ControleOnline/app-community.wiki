@@ -21,3 +21,14 @@ Home base da wiki tecnica do submodulo `ui-common`.
 | Página | O que documenta |
 | --- | --- |
 | [Device Detail — sync do alias na UI](https://github.com/ControleOnline/ui-common/wiki/Device-Detail-Alias-UI-Sync) | Feedback imediato do nome do device após save em `/device-detail` (Manager); stores + skip de sync (app-community#382) |
+
+## Device Detail (Manager)
+
+Documentação canônica no módulo:
+
+| Página | Link |
+| --- | --- |
+| Device Detail — exclusão de device | [ui-common wiki](https://github.com/ControleOnline/ui-common/wiki/Device-Detail-Exclusao) |
+| Device Detail — sync do alias na UI | [ui-common wiki](https://github.com/ControleOnline/ui-common/wiki/Device-Detail-Alias-UI-Sync) |
+
+Issue de produto: [app-community#383](https://github.com/ControleOnline/app-community/issues/383).
