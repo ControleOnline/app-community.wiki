@@ -15,3 +15,9 @@ Home base da wiki tecnica do submodulo `ui-common`.
 - [App-Home](Home)
 - [API-Home](https://github.com/ControleOnline/api-community/wiki)
 - [Documentação para clientes](https://ajuda.controleonline.com/)
+
+## Documentação técnica no submódulo
+
+| Página | O que documenta |
+| --- | --- |
+| [Device Detail — sync do alias na UI](https://github.com/ControleOnline/ui-common/wiki/Device-Detail-Alias-UI-Sync) | Feedback imediato do nome do device após save em `/device-detail` (Manager); stores + skip de sync (app-community#382) |
