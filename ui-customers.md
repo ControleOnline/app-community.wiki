@@ -15,3 +15,8 @@ Home base da wiki tecnica do submodulo `ui-customers`.
 - [App-Home](Home)
 - [API-Home](https://github.com/ControleOnline/api-community/wiki)
 - [Documentação para clientes](https://ajuda.controleonline.com/)
+
+## Fluxos deste módulo
+
+- [Client Details — aba Franquia/Filial (PJ → PJ)](https://github.com/ControleOnline/ui-customers/wiki/Client-Details-Franquia-Filial)
+- [Cliente × Vendedor — vínculo e permissões](https://github.com/ControleOnline/ui-customers/wiki/Cliente-Vendedor-Vinculo-e-Permissoes)
