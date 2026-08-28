@@ -113,5 +113,6 @@ Fluxos que atravessam mais de um submódulo. Comece pelo módulo dono da entrada
 | Fluxo | Entrada |
 | --- | --- |
 | Cliente × Vendedor (vínculo e permissões) | https://github.com/ControleOnline/ui-crm/wiki/Cliente-Vendedor-Vinculo-e-Permissoes |
+| Royalties a pagar (visão Franqueado) | https://github.com/ControleOnline/ui-crm/wiki/Royalties-a-pagar-Franqueado |
 
 Módulos do fluxo: `ui-crm` → `ui-customers` → `api-platform-people`

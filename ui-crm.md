@@ -20,3 +20,4 @@ Home base da wiki tecnica do submodulo `ui-crm`.
 
 - [Oportunidades — estado vazio e filtros](https://github.com/ControleOnline/ui-crm/wiki/Oportunidades-Estado-Vazio-e-Filtros) (wiki `ui-crm`)
 - [Cliente × Vendedor — vínculo e permissões](https://github.com/ControleOnline/ui-crm/wiki/Cliente-Vendedor-Vinculo-e-Permissoes)
+- [Royalties a pagar — visão Franqueado](https://github.com/ControleOnline/ui-crm/wiki/Royalties-a-pagar-Franqueado)
