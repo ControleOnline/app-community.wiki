@@ -22,6 +22,7 @@ Home base da wiki tecnica do submodulo `ui-logistic`.
 | --- | --- |
 | [Own Delivery Handoff](https://github.com/ControleOnline/ui-logistic/wiki/Own-Delivery-Handoff) | Gate ON DELIVERY (ready + provider próprio + cobrança na entrega); issue #610 / flowchart 1 |
 | [Recebíveis motoboy](https://github.com/ControleOnline/ui-logistic/blob/master/docs/technical/Recebiveis-Motoboy-e-Pagamentos.md) | Invoices receiver/payer (repo docs) |
+| [CT-e — Emissão (backend)](https://github.com/ControleOnline/api-platform-accounting/wiki/CT-e-Emissao-NFePHP) | Worker/messenger CT-e modelo 57; Closed só após SEFAZ (accounting; app-community#689) |
 
 Hub do programa E2E: [Flowchart 1](Flowchart-1-Venda-Producao-E2E-Smokes)
 
