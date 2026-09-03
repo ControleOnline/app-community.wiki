@@ -51,6 +51,7 @@ Espelho da skill: [agents-mcp smoke-test-flows.md](https://github.com/ControleOn
 | --- | --- |
 | [CI e runtime Node](ci-node-runtime) | Versão Node 20 obrigatória; alinhamento Scrutinizer e workflows |
 | [Production deploy gate](production-deploy-gate) | Job 1.5 · Require staging checks: exact/ancestor/fallback antes de publicar master |
+| [Staging web — APP_TYPE ADMIN](staging-web-app-type-admin) | Homologação em `staging.controleonline.com` publica ADMIN (`ftp_product=admin`); contrato em `deploy.yml` + `resolveAppDomain.test.js` (#717) |
 | [Cielo PDV deploy — version/versionCode](cielo-pdv-deploy-versioning) | Fórmula posicional `(MAJOR*10000)+(MINOR*100)+PATCH`; atualização simultânea de `expo.version` e `expo.android.versionCode` no workflow Cielo PDV Lave-Go Staging |
 
 ## Submódulos do app
