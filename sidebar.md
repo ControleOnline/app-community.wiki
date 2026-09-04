@@ -12,3 +12,4 @@
 
 * [Home da API](https://github.com/ControleOnline/api-community/wiki)
 * [README](README)
+* [Theme Manager — empresa selecionada](https://github.com/ControleOnline/ui-layout/wiki/Theme-Manager-Empresa-Selecionada)

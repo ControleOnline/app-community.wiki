@@ -54,6 +54,12 @@ Espelho da skill: [agents-mcp smoke-test-flows.md](https://github.com/ControleOn
 | [Staging web — APP_TYPE ADMIN](staging-web-app-type-admin) | Homologação em `staging.controleonline.com` publica ADMIN (`ftp_product=admin`); contrato em `deploy.yml` + `resolveAppDomain.test.js` (#717) |
 | [Cielo PDV deploy — version/versionCode](cielo-pdv-deploy-versioning) | Fórmula posicional `(MAJOR*10000)+(MINOR*100)+PATCH`; atualização simultânea de `expo.version` e `expo.android.versionCode` no workflow Cielo PDV Lave-Go Staging |
 
+## Manager / temas
+
+| Página | O que documenta |
+| --- | --- |
+| [Theme Manager — tema da empresa selecionada](https://github.com/ControleOnline/ui-layout/wiki/Theme-Manager-Empresa-Selecionada) | ui-layout: um tema por `currentCompany`, sem `GET /themes` coleção (#691) |
+
 ## Submódulos do app
 
 Use esta wiki como home padrão para todos os submódulos do `app-community`.

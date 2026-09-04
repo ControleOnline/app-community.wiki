@@ -15,3 +15,9 @@ Home base da wiki tecnica do submodulo `ui-layout`.
 - [App-Home](Home)
 - [API-Home](https://github.com/ControleOnline/api-community/wiki)
 - [Documentação para clientes](https://ajuda.controleonline.com/)
+
+## Fluxos
+
+| Página | O que documenta |
+| --- | --- |
+| [Theme Manager — tema da empresa selecionada](https://github.com/ControleOnline/ui-layout/wiki/Theme-Manager-Empresa-Selecionada) | Resolução e edição do tema da empresa selecionada (`APP_TYPE=MANAGER`) |
