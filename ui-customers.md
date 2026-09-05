@@ -18,5 +18,7 @@ Home base da wiki tecnica do submodulo `ui-customers`.
 
 ## Fluxos deste módulo
 
+- [Client Details — abas e navegação (sem Categories)](https://github.com/ControleOnline/ui-customers/wiki/Client-Details-Abas-Navegacao)
+
 - [Client Details — aba Franquia/Filial (PJ → PJ)](https://github.com/ControleOnline/ui-customers/wiki/Client-Details-Franquia-Filial)
 - [Cliente × Vendedor — vínculo e permissões](https://github.com/ControleOnline/ui-customers/wiki/Cliente-Vendedor-Vinculo-e-Permissoes)
