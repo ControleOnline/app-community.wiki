@@ -17,6 +17,14 @@ Este índice é a porta de entrada humana e a fonte de associação do QA. Todo 
 | `device-configuracao` | [Smoke helpers — device-configuracao](Smoke-Helpers-Device-Configuracao) |
 | `pedido-criacao` | [ui-orders](https://github.com/ControleOnline/ui-orders/wiki) · [ui-crm](https://github.com/ControleOnline/ui-crm/wiki) |
 | `sales-production` | [Venda / produção — fluxo geral e subfluxos por contexto](Venda-Producao) |
+| `cliente-cadastro` | [Cadastro de cliente](Venda-Producao#cliente-cadastro) |
+| `funcionario-cadastro` | [Cadastro de funcionário](Venda-Producao#funcionario-cadastro) |
+| `minhas-empresas-cadastro` | [Minhas empresas](Venda-Producao#minhas-empresas-cadastro) |
+| `franquia-cadastro` | [Franquias dentro de minhas empresas](Venda-Producao#franquia-cadastro) |
+| `fornecedor-cadastro` | [Cadastro de fornecedor](Venda-Producao#fornecedor-cadastro) |
+| `vendedor-cadastro` | [Cadastro e operação de vendedor](Venda-Producao#vendedor-cadastro) |
+| `motoboy-cadastro` | [Cadastro de motoboy](Venda-Producao#motoboy-cadastro) |
+| `transportador-cadastro` | [Cadastro de transportador](Venda-Producao#transportador-cadastro) |
 | `producao-fluxo` | subfluxo `ppc-production` em [Venda / produção](Venda-Producao) |
 | `cliente-cadastro` | [ui-people — Cadastro de Pessoas](https://github.com/ControleOnline/ui-people/wiki/Cadastro-de-Pessoas) · [ui-customers](https://github.com/ControleOnline/ui-customers/wiki) |
 | `usuario-permissao` | [ui-users](https://github.com/ControleOnline/ui-users/wiki) · [api-platform-people — Create Account](https://github.com/ControleOnline/api-platform-people/wiki/Auto-cadastro-Create-Account) |
@@ -64,6 +72,13 @@ As referências históricas aos flowcharts do admin não são fonte de aceite. A
 | `device-configuracao` | admin / operador | Configuração de devices |
 | `pedido-criacao` | vendedor / operador | Criação de pedido |
 | `sales-production` | venda / produção transversal | Venda, produção, pagamento e saída entre apps |
+| `funcionario-cadastro` | RH / gestor | Cadastro de funcionário |
+| `minhas-empresas-cadastro` | titular / gestor | Minhas empresas |
+| `franquia-cadastro` | franqueador / gestor | Franquias vinculadas à empresa |
+| `fornecedor-cadastro` | compras / gestor | Cadastro de fornecedor |
+| `vendedor-cadastro` | vendedor / gestor | Cadastro, usuário e operação de vendedor |
+| `motoboy-cadastro` | logística | Cadastro e operação de motoboy |
+| `transportador-cadastro` | logística | Cadastro e operação de transportador |
 | `producao-fluxo` | produção / operação | Produção |
 | `cliente-cadastro` | CRM / atendimento | Cadastro de cliente |
 | `usuario-permissao` | admin | Usuários, permissões e autenticação |

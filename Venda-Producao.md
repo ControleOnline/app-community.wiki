@@ -121,6 +121,58 @@ O caminho `waiterPosCharge` é diferente do `exitCharge`: o primeiro cobra pelo 
 
 Se a consulta gerar conciliação ou relatório, continuar em [financeiro/cobrança](https://github.com/ControleOnline/app-community/wiki/Smoke-Test-Flows#financeiro-cobrança) ou [relatórios](https://github.com/ControleOnline/app-community/wiki/Smoke-Test-Flows#relatórios-e-consultas), conforme o caso.
 
+## Fluxos de cadastro com URLs próprias
+
+Cada item abaixo é um smoke independente. A tela específica chama internamente `ui-people`, mas mantém sua própria URL, título, permissões, campos e regras.
+
+### `cliente-cadastro`
+
+<!-- fluxo: cliente-cadastro | etapa: url-clientes -->
+
+`ClientsIndex → ClientDetails → cadastro/edição de PF ou PJ → usuário por último`. PF não tem aba de contatos; PJ pode ter contatos.
+
+### `funcionario-cadastro`
+
+<!-- fluxo: funcionario-cadastro | etapa: url-funcionarios -->
+
+`/hr/employees → /hr/employees/details → dados de RH → funções/contrato → usuário por último`.
+
+### `minhas-empresas-cadastro`
+
+<!-- fluxo: minhas-empresas-cadastro | etapa: url-minhas-empresas -->
+
+`MyCompaniesPage → MyCompanyDetails → PJ titular → contatos → usuário do contato por último`.
+
+### `franquia-cadastro`
+
+<!-- fluxo: franquia-cadastro | etapa: url-franquias -->
+
+`FranchiseesIndex → empresa matriz → franquia PJ → vínculos/permissões → contatos → usuário por último`. É um contexto dentro de Minhas Empresas, não um alias de cliente.
+
+### `fornecedor-cadastro`
+
+<!-- fluxo: fornecedor-cadastro | etapa: url-fornecedores -->
+
+`ProvidersIndex → provider detail → cadastro/edição → PJ com contatos ou PF sem contatos → usuário por último`.
+
+### `vendedor-cadastro`
+
+<!-- fluxo: vendedor-cadastro | etapa: url-vendedores -->
+
+`contexto vendedor → pessoa/relacionamento operacional → comissão → usuário por último → venda identifica o vendedor`. Este fluxo não pode ser substituído pelo smoke de cliente ou funcionário.
+
+### `motoboy-cadastro`
+
+<!-- fluxo: motoboy-cadastro | etapa: url-motoboys -->
+
+`/delivery/courier → pessoa → veículo → presença/escala → pedido/pagamento → usuário por último`.
+
+### `transportador-cadastro`
+
+<!-- fluxo: transportador-cadastro | etapa: url-transportadores -->
+
+`ui-carrier/ui-providers → pessoa/empresa transportadora → documentos/vínculo logístico → usuário por último`. Não confundir com fornecedor ou motoboy.
+
 ## Contrato de smoke e arquivos
 
 Todo teste, manifesto e arquivo alterado que implemente uma etapa deve declarar no topo `fluxo: sales-production | etapa: <subfluxo>`. O manifesto precisa listar os passos e evidenciar as transições entre apps. O índice central [Smoke-Test-Flows](Smoke-Test-Flows) é obrigatório para QA.
@@ -135,4 +187,3 @@ Todo teste, manifesto e arquivo alterado que implemente uma etapa deve declarar 
 | produção e ready | `ppc-production` nesta página |
 | entrega própria | `delivery-handoff` nesta página |
 | courier iFood/99 ou API externa | [integracao-api](https://github.com/ControleOnline/api-community/wiki/Fluxos-de-Smoke#integracao-api) |
-
