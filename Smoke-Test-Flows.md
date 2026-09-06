@@ -16,7 +16,8 @@ Este índice é a porta de entrada humana e a fonte de associação do QA. Todo 
 | `compra-fluxo` | [ui-orders](https://github.com/ControleOnline/ui-orders/wiki) |
 | `device-configuracao` | [Smoke helpers — device-configuracao](Smoke-Helpers-Device-Configuracao) |
 | `pedido-criacao` | [ui-orders](https://github.com/ControleOnline/ui-orders/wiki) · [ui-crm](https://github.com/ControleOnline/ui-crm/wiki) |
-| `producao-fluxo` | [Flowchart 1 — Venda / produção](Flowchart-1-Venda-Producao-E2E-Smokes) |
+| `sales-production` | [Venda / produção — fluxo geral e subfluxos por contexto](Venda-Producao) |
+| `producao-fluxo` | [Produção — referência específica](Flowchart-1-Venda-Producao-E2E-Smokes) · subfluxo `ppc-production` em [Venda / produção](Venda-Producao) |
 | `cliente-cadastro` | [ui-people — Cadastro de Pessoas](https://github.com/ControleOnline/ui-people/wiki/Cadastro-de-Pessoas) · [ui-customers](https://github.com/ControleOnline/ui-customers/wiki) |
 | `usuario-permissao` | [ui-users](https://github.com/ControleOnline/ui-users/wiki) · [api-platform-people — Create Account](https://github.com/ControleOnline/api-platform-people/wiki/Auto-cadastro-Create-Account) |
 | `financeiro-cobranca` | [ui-financial](https://github.com/ControleOnline/ui-financial/wiki) |
@@ -62,6 +63,7 @@ As referências históricas aos flowcharts do admin não são fonte de aceite. A
 | `compra-fluxo` | comprador / loja / POS | Compra |
 | `device-configuracao` | admin / operador | Configuração de devices |
 | `pedido-criacao` | vendedor / operador | Criação de pedido |
+| `sales-production` | venda / produção transversal | Venda, produção, pagamento e saída entre apps |
 | `producao-fluxo` | produção / operação | Produção |
 | `cliente-cadastro` | CRM / atendimento | Cadastro de cliente |
 | `usuario-permissao` | admin | Usuários, permissões e autenticação |
@@ -90,6 +92,7 @@ Os fluxos acima atravessam várias visões do produto. Exemplos de encaixe (não
 | `compra-fluxo` | SHOP, POS | ui-shop, ui-orders |
 | `device-configuracao` | MANAGER, ADMIN | ui-common, ui-config, ui-manager |
 | `pedido-criacao` | POS, CRM, MANAGER | ui-orders, ui-crm |
+| `sales-production` | MANAGER, SHOP, POS, CHECKOUT, PPC, DELIVERY, CAIXA | ui-manager, ui-shop, ui-orders, ui-ppc, ui-logistic e integrações |
 | `producao-fluxo` | MANAGER, SERVICE | ui-orders, ui-logistic |
 | `cliente-cadastro` | CRM, MANAGER | ui-customers, ui-people, ui-crm |
 | `usuario-permissao` | ADMIN, MANAGER | ui-login, ui-people, ui-users |
