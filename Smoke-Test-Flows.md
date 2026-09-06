@@ -17,7 +17,7 @@ Este índice é a porta de entrada humana e a fonte de associação do QA. Todo 
 | `device-configuracao` | [Smoke helpers — device-configuracao](Smoke-Helpers-Device-Configuracao) |
 | `pedido-criacao` | [ui-orders](https://github.com/ControleOnline/ui-orders/wiki) · [ui-crm](https://github.com/ControleOnline/ui-crm/wiki) |
 | `sales-production` | [Venda / produção — fluxo geral e subfluxos por contexto](Venda-Producao) |
-| `producao-fluxo` | [Produção — referência específica](Flowchart-1-Venda-Producao-E2E-Smokes) · subfluxo `ppc-production` em [Venda / produção](Venda-Producao) |
+| `producao-fluxo` | subfluxo `ppc-production` em [Venda / produção](Venda-Producao) |
 | `cliente-cadastro` | [ui-people — Cadastro de Pessoas](https://github.com/ControleOnline/ui-people/wiki/Cadastro-de-Pessoas) · [ui-customers](https://github.com/ControleOnline/ui-customers/wiki) |
 | `usuario-permissao` | [ui-users](https://github.com/ControleOnline/ui-users/wiki) · [api-platform-people — Create Account](https://github.com/ControleOnline/api-platform-people/wiki/Auto-cadastro-Create-Account) |
 | `financeiro-cobranca` | [ui-financial](https://github.com/ControleOnline/ui-financial/wiki) |
