@@ -40,6 +40,7 @@ Esta wiki é a porta de entrada técnica do `app-community`.
 | Página | O que documenta |
 | --- | --- |
 | [Smoke Test Flows](Smoke-Test-Flows) | Catálogo canônico de fluxos de negócio (`fluxo: <id>`), gate de evidência visual completa (prints por etapa) e regras de uso para QA/Developer |
+| [Índice central de fluxos](Smoke-Test-Flows) | Entrada obrigatória para humanos e QA; cada fluxo aponta para sua página wiki de referência |
 | [Smoke helpers — device-configuracao](Smoke-Helpers-Device-Configuracao) | Biblioteca reutilizável: login ADMIN, DeviceConfig PDV/DISPLAY/PRINT, switchApp POS/PPC/CHECKOUT; `fluxo: device-configuracao`, flowchartIds [1] |
 | [Flowchart 1 — Venda / produção (E2E Smokes)](Flowchart-1-Venda-Producao-E2E-Smokes) | Programa de smokes E2E amarrados ao flowchart admin id=1 (`sales-production`): jornadas, APP_TYPE, manifesto e filhas (#601) |
 

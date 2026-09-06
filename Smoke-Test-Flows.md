@@ -6,6 +6,27 @@ Espelho técnico do catálogo canônico de **fluxos de negócio** usados em smok
 
 Alterações no catálogo só por solicitação humana explícita. Agents não inventam novos fluxos.
 
+## Índice central obrigatório
+
+Este índice é a porta de entrada humana e a fonte de associação do QA. Todo smoke deve apontar para um item abaixo; o QA recusa qualquer código sem `fluxo: <id>`, página wiki central, manifesto de etapas e comentário de topo `fluxo: <id> | etapa: <id>` nos arquivos alterados.
+
+| fluxo | página de referência |
+| --- | --- |
+| `produto-cadastro` | [ui-products](https://github.com/ControleOnline/ui-products/wiki) |
+| `compra-fluxo` | [ui-orders](https://github.com/ControleOnline/ui-orders/wiki) |
+| `device-configuracao` | [Smoke helpers — device-configuracao](Smoke-Helpers-Device-Configuracao) |
+| `pedido-criacao` | [ui-orders](https://github.com/ControleOnline/ui-orders/wiki) · [ui-crm](https://github.com/ControleOnline/ui-crm/wiki) |
+| `producao-fluxo` | [Flowchart 1 — Venda / produção](Flowchart-1-Venda-Producao-E2E-Smokes) |
+| `cliente-cadastro` | [ui-people — Cadastro de Pessoas](https://github.com/ControleOnline/ui-people/wiki/Cadastro-de-Pessoas) · [ui-customers](https://github.com/ControleOnline/ui-customers/wiki) |
+| `usuario-permissao` | [ui-users](https://github.com/ControleOnline/ui-users/wiki) · [api-platform-people — Create Account](https://github.com/ControleOnline/api-platform-people/wiki/Auto-cadastro-Create-Account) |
+| `financeiro-cobranca` | [ui-financial](https://github.com/ControleOnline/ui-financial/wiki) |
+| `logistica-entrega` | [ui-logistic](https://github.com/ControleOnline/ui-logistic/wiki) |
+| `relatorio-consulta` | [ui-report](https://github.com/ControleOnline/ui-report/wiki) |
+| `integracao-api` | [api-community — Fluxos de Smoke](https://github.com/ControleOnline/api-community/wiki/Fluxos-de-Smoke) |
+| `outros` | [Justificativa e fallback](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/smoke-test-flows.md#catálogo-oficial) |
+
+O índice correspondente da API está em [api-community — Fluxos de Smoke](https://github.com/ControleOnline/api-community/wiki/Fluxos-de-Smoke). As duas páginas devem permanecer sincronizadas.
+
 ## Gate obrigatório de evidência visual
 
 QA **não pode aprovar** smoke test de UI/browser se a evidência não cobrir o fluxo inteiro com prints/screenshot.
@@ -28,26 +49,9 @@ Falta de prints por etapa, prints que não permitem reconstruir a jornada ou smo
 Relação com qualidade de código: [code-quality.md](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/code-quality.md) — evidência parcial bloqueia QA; manifesto deve permitir reconstruir a jornada.
 
 
-## Flowcharts publicados no admin (vínculo operacional)
+## Fonte antiga não utilizada
 
-O catálogo de fluxos de negócio **não substitui** os flowcharts do tenant admin. Soma-se a eles.
-
-Antes de dar `agent:qa:accepted` em smoke de UI dos produtos **POS, SHOP, PPC, DELIVERY, CHECKOUT ou MANAGER**, o QA **deve ler** os flowcharts habilitados:
-
-1. `GET https://api.controleonline.com/flowcharts` (e `/flowcharts/{id}` quando precisar do diagrama).
-2. Headers permitidos (token **nunca** no git): `api-token` e `app-domain: admin.controleonline.com`.
-3. Credencial: Drive `admin-api.json` (pasta de credenciais do ecossistema). **Não** colar o token em issue, PR, wiki ou arquivo versionado.
-4. UI de conferência: `https://admin.controleonline.com/admin/flowcharts/{id}`.
-
-O smoke só é aceito se:
-
-- declarar um ou mais `flowchartIds` **existentes e `enabled`** no admin;
-- tiver prints/screenshot de cada etapa relevante da jornada daquele flowchart;
-- continuar declarando `fluxo: <id>` deste catálogo (não substitui, soma).
-
-Smoke órfão (`fluxo: outros` **sem** `flowchartId` válido) em entrega de UI desses produtos **bloqueia** aceite. O comentário de recusa do QA deve citar **falta de flowchart** ou **falta de print por etapa**.
-
-Fonte canônica da regra: [smoke-test-flows.md](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/smoke-test-flows.md) · [qa/agent.md](https://github.com/ControleOnline/agents-mcp/blob/master/agents/roles/qa/agent.md) · issue [agents-mcp#177](https://github.com/ControleOnline/agents-mcp/issues/177).
+As referências históricas aos flowcharts do admin não são fonte de aceite. A fonte vigente é o índice central acima e as páginas wiki vinculadas.
 
 
 ## Catálogo oficial
@@ -105,9 +109,9 @@ Cada módulo deve documentar o que **faz** e o que **não deve assumir** na vis�
 | `scripts/run-browser-smokes.cjs` | runner |
 | `scripts/validate-smoke-flow-catalog.cjs` | validação do catálogo local vs canônico |
 
-## Suites de referência (flowchart 1)
+## Suites de referência por fluxo
 
-Exemplos de smoke E2E amarrados ao flowchart admin **id=1** (Venda / produção):
+Exemplos de smoke E2E devem apontar para uma página do índice central e declarar cada etapa no manifesto:
 
 | Suite | Módulo | Issue | Contrato documentado |
 | --- | --- | --- | --- |
@@ -122,19 +126,16 @@ Exemplos de smoke E2E amarrados ao flowchart admin **id=1** (Venda / produção)
 | Papel QA | https://github.com/ControleOnline/agents-mcp/blob/master/agents/roles/qa/agent.md |
 | Wiki API — Fluxos de Smoke | https://github.com/ControleOnline/api-community/wiki/Fluxos-de-Smoke |
 | Issue de origem (hotfix visual) | https://github.com/ControleOnline/agents-mcp/issues/175 |
-| Gate flowcharts admin + flowchartIds | https://github.com/ControleOnline/agents-mcp/issues/177 |
-| Programa E2E flowchart 1 (Venda/produção) | [Flowchart-1-Venda-Producao-E2E-Smokes](Flowchart-1-Venda-Producao-E2E-Smokes) · [app-community#601](https://github.com/ControleOnline/app-community/issues/601) |
+| Índice central da API | https://github.com/ControleOnline/api-community/wiki/Fluxos-de-Smoke |
 
 
-## Jornadas flowchart 1 (admin sales-production)
-
-Documentação técnica das jornadas E2E ligadas ao [flowchart admin #1](https://admin.controleonline.com/admin/flowcharts/1) (programa [app-community#601](https://github.com/ControleOnline/app-community/issues/601)).
+## Jornadas documentadas
 
 | Jornada | Módulo / página | Issue |
 | --- | --- | --- |
 | Single product balcão/prepaid → Ready | [ui-orders · Flowchart 1 prepaid](https://github.com/ControleOnline/ui-orders/wiki/Flowchart-1-Single-Product-Prepaid) | [#603](https://github.com/ControleOnline/app-community/issues/603) |
 
-Cada jornada declara `flowchartIds: [1]` + `fluxo:` do catálogo acima e gera prints por etapa (gate agents-mcp#177).
+Cada jornada declara `fluxo: <id>`, página wiki central, etapa e gera prints por etapa.
 
 ## Fora de escopo desta página
 
@@ -145,12 +146,11 @@ Cada jornada declara `flowchartIds: [1]` + `fluxo:` do catálogo acima e gera pr
 
 ## Helpers reutilizáveis — `device-configuracao`
 
-Biblioteca de smoke (login ADMIN + DeviceConfig PDV/DISPLAY/PRINT + troca de app) usada como pré-condição das jornadas do **flowchart 1**.
+Biblioteca de smoke (login ADMIN + DeviceConfig PDV/DISPLAY/PRINT + troca de app) usada como pré-condição das jornadas de `device-configuracao`.
 
 Documentação técnica completa: **[Smoke helpers — device-configuracao](Smoke-Helpers-Device-Configuracao)**.
 
 - Código: `ui-tests` `src/tests/helpers/adminDeviceFlow.js` (+ `adminLogin`, `deviceConfig`, `switchApp`, `smokeCredentials`, `smokeEvidence`).
 - Spec isolado: `ui-tests` `src/tests/browser/admin/device-configuracao.spec.js`.
-- Manifesto: `flowchartIds: [1]`, `fluxo: device-configuracao`, prints: login → lista-devices → pdv/display/print salvos → app-pos-aberto.
+- Manifesto: `fluxo: device-configuracao`, página no índice central, etapas e prints: login → lista-devices → pdv/display/print salvos → app-pos-aberto.
 - Issue: [app-community#602](https://github.com/ControleOnline/app-community/issues/602).
-
