@@ -18,7 +18,7 @@ Home base da wiki tecnica do submodulo `ui-people`.
 
 ## Documentação técnica relacionada
 
-- [People list — filtros linkType / employees-index](https://github.com/ControleOnline/ui-people/wiki/People-List-LinkType-Filters-Employees-Index) (app-community#760)
+- [People list — filtros linkType / employees-index](https://github.com/ControleOnline/ui-people/wiki/People-List-LinkType-Filters-Employees-Index) (app-community#760, #967, #981)
 
 ## Ownership do detalhe de pessoas
 

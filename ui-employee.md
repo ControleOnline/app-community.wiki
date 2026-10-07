@@ -15,3 +15,8 @@ Home base da wiki tecnica do submodulo `ui-employee`.
 - [App-Home](Home)
 - [API-Home](https://github.com/ControleOnline/api-community/wiki)
 - [Documentação para clientes](https://ajuda.controleonline.com/)
+
+## Documentação técnica relacionada
+
+- [Colaboradores da currentCompany](https://github.com/ControleOnline/ui-employee/wiki/Colaboradores-Lista-CurrentCompany) (app-community#981; canônico em ui-people)
+- [People list — employees-index](https://github.com/ControleOnline/ui-people/wiki/People-List-LinkType-Filters-Employees-Index)
