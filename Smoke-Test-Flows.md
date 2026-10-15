@@ -97,7 +97,7 @@ As referências históricas aos flowcharts do admin não são fonte de aceite. A
 5. Smokes de infraestrutura, login genérico, healthcheck ou UI pontual sem jornada de negócio → `outros`, com justificativa objetiva.
 6. Testes espalhados por módulo devem ser encaixados em um manifesto por fluxo; o módulo/arquivo executado é detalhe de implementação.
 
-## Encaixe por visão (`APP_TYPE`)
+## Encaixe por visão (`people_domain.app_type`)
 
 Os fluxos acima atravessam várias visões do produto. Exemplos de encaixe (não exaustivo):
 

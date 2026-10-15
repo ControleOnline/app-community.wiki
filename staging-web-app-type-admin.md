@@ -1,4 +1,4 @@
-# Staging web — APP_TYPE ADMIN
+# Staging web — domínio ADMIN (domain-first)
 
 Documentação técnica da publicação do app **ADMIN** em `https://staging.controleonline.com` (em vez de MANAGER).
 
@@ -30,7 +30,7 @@ Arquivo canônico do pipeline:
 WEB_MATRIX='{"include":[{"app_type":"ADMIN","ftp_product":"admin","app_domain":"https://staging.controleonline.com"}]}'
 ```
 
-O job web consome a matrix (`matrix.app_type`, `matrix.ftp_product`, `matrix.app_domain`) e exporta o build com `APP_TYPE` correspondente.
+O job web consome a matrix (`matrix.app_type`, `matrix.ftp_product`, `matrix.app_domain`) e exporta o build com `people_domain.app_type` / domínio correspondente.
 
 ## Teste de contrato
 
@@ -50,7 +50,7 @@ npx jest src/tests/scripts/resolveAppDomain.test.js --runInBand
 
 Qualquer regressão que volte staging para MANAGER (ou altere o domínio sem atualizar o teste) falha o contrato.
 
-## Encaixe em APP_TYPE / modos
+## Encaixe em app_type (domínio) / modos
 
 Conforme [MODOS_OPERACAO.md](https://github.com/ControleOnline/app-community/blob/master/MODOS_OPERACAO.md):
 

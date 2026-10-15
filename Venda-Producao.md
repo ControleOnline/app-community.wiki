@@ -1,4 +1,4 @@
-<!-- fluxo: sales-production | etapa: geral | APP_TYPE: transversal -->
+<!-- fluxo: sales-production | etapa: geral | app_type (domínio): transversal -->
 
 # Fluxo `sales-production` — Venda / produção
 
@@ -55,7 +55,7 @@ Cada seção é um subfluxo do mesmo `fluxo: sales-production`; o smoke pode ter
 
 ### `manager-setup` — MANAGER / ADMIN
 
-<!-- fluxo: sales-production | etapa: manager-setup | APP_TYPE: MANAGER -->
+<!-- fluxo: sales-production | etapa: manager-setup | app_type (domínio): MANAGER -->
 
 `MANAGER → empresa → usuários/permissões → menus → PDV/DISPLAY/PRINT → canal habilitado`.
 
@@ -63,7 +63,7 @@ Saída: [configuração de devices](Smoke-Helpers-Device-Configuracao) e, para p
 
 ### `shop-order` — SHOP
 
-<!-- fluxo: sales-production | etapa: shop-order | APP_TYPE: SHOP -->
+<!-- fluxo: sales-production | etapa: shop-order | app_type (domínio): SHOP -->
 
 `SHOP → catálogo → carrinho → pedido → política de pagamento`.
 
@@ -71,7 +71,7 @@ Saída: [configuração de devices](Smoke-Helpers-Device-Configuracao) e, para p
 
 ### `pos-counter` e `pos-linked` — POS / PDV
 
-<!-- fluxo: sales-production | etapa: pos-counter | APP_TYPE: POS -->
+<!-- fluxo: sales-production | etapa: pos-counter | app_type (domínio): POS -->
 
 - Balcão: `POS → pedido balcão → prepaid? → CHECKOUT ou sale order`.
 - Mesa/comanda: `POS → garçom → mesa/comanda → itens → linked order → preparar → cobrança no POS ou na saída`.
@@ -80,7 +80,7 @@ O vendedor/garçom segue este caminho próprio; não deve ser tratado como o cad
 
 ### `checkout-payment` — CHECKOUT / CAIXA
 
-<!-- fluxo: sales-production | etapa: checkout-payment | APP_TYPE: CHECKOUT -->
+<!-- fluxo: sales-production | etapa: checkout-payment | app_type (domínio): CHECKOUT -->
 
 `CHECKOUT → invoice → carteira/meio de pagamento → pago → sale order`.
 
@@ -88,7 +88,7 @@ Na saída, o checkout só cobra saldo residual correspondente a `mesa/comanda`, 
 
 ### `ppc-production` — PPC / produção
 
-<!-- fluxo: sales-production | etapa: ppc-production | APP_TYPE: PPC -->
+<!-- fluxo: sales-production | etapa: ppc-production | app_type (domínio): PPC -->
 
 `sale order → fila materializada → produção → print → separação → conferência → ready`.
 
@@ -96,7 +96,7 @@ Se o produto não possuir fila, pule apenas a produção e a impressão: `sale o
 
 ### `delivery-handoff` — DELIVERY
 
-<!-- fluxo: sales-production | etapa: delivery-handoff | APP_TYPE: DELIVERY -->
+<!-- fluxo: sales-production | etapa: delivery-handoff | app_type (domínio): DELIVERY -->
 
 `ready → tipo delivery → próprio?`.
 
@@ -107,7 +107,7 @@ Para contratos HTTP e estados de API, seguir o subfluxo equivalente em [Venda / 
 
 ### `exit-handoff` — mesa, comanda e retirada
 
-<!-- fluxo: sales-production | etapa: exit-handoff | APP_TYPE: POS/CHECKOUT -->
+<!-- fluxo: sales-production | etapa: exit-handoff | app_type (domínio): POS/CHECKOUT -->
 
 `ready → saída mesa/comanda ou retirada → cobrar no POS do garçom ou CHECKOUT/MANAGER → closed`.
 
@@ -115,7 +115,7 @@ O caminho `waiterPosCharge` é diferente do `exitCharge`: o primeiro cobra pelo 
 
 ### `cash-close` — CAIXA / financeiro
 
-<!-- fluxo: sales-production | etapa: cash-close | APP_TYPE: CAIXA -->
+<!-- fluxo: sales-production | etapa: cash-close | app_type (domínio): CAIXA -->
 
 `invoice, cobrança de saída/entrega, saldo e fechamento → pedido encerrado`.
 

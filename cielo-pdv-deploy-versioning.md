@@ -29,7 +29,7 @@ Nome do workflow: **DEPLOY CIELO PDV LAVEGO MASTER**.
 - `workflow_run` do workflow **"Deploy Android Apps"** (completed, branch `master`);
 - ou `workflow_dispatch` manual.
 
-O job define `APP_TYPE=POS`, `PACKAGE_NAME=com.lavego.staging`, assets `pos_lavego`, endpoints `apinew.lave-go.com` / `app.lave-go.com`.
+O job define `app_type=POS`, `PACKAGE_NAME=com.lavego.staging`, assets `pos_lavego`, endpoints `apinew.lave-go.com` / `app.lave-go.com`.
 
 ## Fórmula do versionCode posicional
 
@@ -99,9 +99,9 @@ Não versionar valores de secrets; apenas nomes de variáveis e o contrato de pa
 - **Escopo**: workflow `cielo-deploy-pdv-lavego-STAGING.yml`, convenção posicional de `versionCode`, paths FTP baseados em `APP_VERSION`, e o segundo destino (Extra FTP Lave-Go).
 - **Fora de escopo**: pipelines genéricos (`deploy.yml`, `deploy-lave-go.yml`, `android-deploy-lavego-shop-v2.yml`), versionamento de outros white-labels, e lógica de Play Store track.
 
-## Visão de produto (`APP_TYPE`)
+## Visão de produto (`people_domain.app_type`)
 
-- Este pipeline entrega o binário **POS** (`APP_TYPE=POS`) white-label Lave-Go (`com.lavego.staging`).
+- Este pipeline entrega o binário **POS** (`app_type=POS`) white-label Lave-Go (`com.lavego.staging`).
 - Não altera regras de negócio de pedidos, caixa ou PCP; apenas o artefato Android e sua publicação.
 
 ## Referências

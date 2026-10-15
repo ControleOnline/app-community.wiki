@@ -6,7 +6,7 @@ Documentação técnica da biblioteca reutilizável de smoke que prepara o tenan
 
 **Catálogo:** `fluxo: device-configuracao` · `flowchartIds: [1]` — ver [Smoke Test Flows](Smoke-Test-Flows).
 
-## Papel no produto (`APP_TYPE`)
+## Papel no produto (`people_domain.app_type`)
 
 | Visão | O que este helper faz | O que **não** faz |
 | --- | --- | --- |

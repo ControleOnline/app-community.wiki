@@ -20,4 +20,4 @@ Home base da wiki tecnica do submodulo `ui-layout`.
 
 | Página | O que documenta |
 | --- | --- |
-| [Theme Manager — tema da empresa selecionada](https://github.com/ControleOnline/ui-layout/wiki/Theme-Manager-Empresa-Selecionada) | Resolução e edição do tema da empresa selecionada (`APP_TYPE=MANAGER`) |
+| [Theme Manager — tema da empresa selecionada](https://github.com/ControleOnline/ui-layout/wiki/Theme-Manager-Empresa-Selecionada) | Resolução e edição do tema da empresa selecionada (`app_type=MANAGER`) |

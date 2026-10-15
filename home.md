@@ -42,7 +42,7 @@ Esta wiki é a porta de entrada técnica do `app-community`.
 | [Smoke Test Flows](Smoke-Test-Flows) | Catálogo canônico de fluxos de negócio (`fluxo: <id>`), gate de evidência visual completa (prints por etapa) e regras de uso para QA/Developer |
 | [Índice central de fluxos](Smoke-Test-Flows) | Entrada obrigatória para humanos e QA; cada fluxo aponta para sua página wiki de referência |
 | [Smoke helpers — device-configuracao](Smoke-Helpers-Device-Configuracao) | Biblioteca reutilizável: login ADMIN, DeviceConfig PDV/DISPLAY/PRINT, switchApp POS/PPC/CHECKOUT; `fluxo: device-configuracao`, flowchartIds [1] |
-| [Flowchart 1 — Venda / produção (E2E Smokes)](Flowchart-1-Venda-Producao-E2E-Smokes) | Programa de smokes E2E amarrados ao flowchart admin id=1 (`sales-production`): jornadas, APP_TYPE, manifesto e filhas (#601) |
+| [Flowchart 1 — Venda / produção (E2E Smokes)](Flowchart-1-Venda-Producao-E2E-Smokes) | Programa de smokes E2E amarrados ao flowchart admin id=1 (`sales-production`): jornadas, app_type (domínio), manifesto e filhas (#601) |
 
 Espelho da skill: [agents-mcp smoke-test-flows.md](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/smoke-test-flows.md).
 
@@ -52,7 +52,7 @@ Espelho da skill: [agents-mcp smoke-test-flows.md](https://github.com/ControleOn
 | --- | --- |
 | [CI e runtime Node](ci-node-runtime) | Versão Node 20 obrigatória; alinhamento Scrutinizer e workflows |
 | [Production deploy gate](production-deploy-gate) | Job 1.5 · Require staging checks: exact/ancestor/fallback antes de publicar master |
-| [Staging web — APP_TYPE ADMIN](staging-web-app-type-admin) | Homologação em `staging.controleonline.com` publica ADMIN (`ftp_product=admin`); contrato em `deploy.yml` + `resolveAppDomain.test.js` (#717) |
+| [Staging web — app_type (domínio) ADMIN](staging-web-app-type-admin) | Homologação em `staging.controleonline.com` publica ADMIN (`ftp_product=admin`); contrato em `deploy.yml` + `resolveAppDomain.test.js` (#717) |
 | [Cielo PDV deploy — version/versionCode](cielo-pdv-deploy-versioning) | Fórmula posicional `(MAJOR*10000)+(MINOR*100)+PATCH`; atualização simultânea de `expo.version` e `expo.android.versionCode` no workflow Cielo PDV Lave-Go Staging |
 
 ## Manager / temas
