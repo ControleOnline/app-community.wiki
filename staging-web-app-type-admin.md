@@ -17,7 +17,7 @@ Homologação web em staging passa a refletir a visão **ADMIN** (menus, acessos
 | master (produção web) | `master` | matrix multi-app | MANAGER, SHOP, ADMIN, MKT (domínios próprios) | manager, shop, admin, mkt |
 
 - O **domínio** de staging permanece `https://staging.controleonline.com` (não há host novo).
-- API/socket de staging continuam `https://s.controleonline.com` / `wss://s.controleonline.com`.
+- API de staging continua em `https://s.controleonline.com`; o WebSocket usa `wss://wss.s.controleonline.com` (servidor de aplicação), porque a hospedagem web da API não suporta WebSocket. Em dev: API `https://d.controleonline.com`, WebSocket `wss://wss.d.controleonline.com`.
 - Produção **não** muda: ADMIN de produção permanece em `https://admin.controleonline.com`.
 
 ## Onde a regra vive
