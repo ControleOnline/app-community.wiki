@@ -21,7 +21,7 @@ O gate existe para impedir publicação em produção (`master`) sem evidência 
 
 ## Critérios de aceite (ordem)
 
-O gate consulta runs concluídos com sucesso de `pull-request-checks.yml` na branch **`staging`** (até 50 runs recentes) e aplica, nesta ordem:
+O gate (`deploy.yml`) consulta os runs concluídos com sucesso do próprio **Deploy** na branch **`staging`** (até 50 runs recentes). Só aceita o run em que o job **`3 · Staging browser tests`** rodou e passou: pulado (`skip_tests`) não conta. Desde a 1.10.262 (#1928, #777), esse job roda os [Smokes por tela](Smokes-por-tela) contra o staging que o job `2 · Web` acabou de publicar. Com o run escolhido, o gate aplica, nesta ordem:
 
 1. **Match exato de SHA**  
    `headSha` do check de staging == `github.sha` do run de produção (cenário ideal de promote fast-forward).
