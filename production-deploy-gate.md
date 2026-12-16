@@ -29,6 +29,8 @@ O gate (`deploy.yml`) consulta os runs concluídos com sucesso do próprio **Dep
 2. **SHA ancestral**  
    Via Compare API (`repos/{owner}/{repo}/compare/{CHECK_SHA}...{TARGET_SHA}`): se o status for `ahead` ou `identical`, o check de staging é ancestral (ou idêntico) ao commit de master. Cobre promote + commits pós-promote em master (ex.: version bump).
 
+   **Mesma árvore (#1934):** se o compare der `diverged`, o gate aceita quando a árvore (tree SHA) do commit de staging é igual à do commit de produção. É o caso do mesmo `rc/*` mergeado em staging e em master com merge commits diferentes, e garante que vai para produção exatamente o conteúdo testado.
+
 3. **Fallback controlado (fail-open com aviso)**  
    Se nenhum check ancestral for encontrado, aceita quando existem **ambos**:
    - último (ou recente) run **sucesso** de `pull-request-checks.yml` em `staging`;
