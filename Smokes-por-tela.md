@@ -67,6 +67,37 @@ screenSmoke({
 
 Use `public: true` para tela sem sessão (login). Não use `page.route` nem dados fictícios: o smoke de tela usa a API real do ambiente.
 
+### Outros estados da mesma tela (`steps`)
+
+Quando a tela tem painéis ou avisos que o QA precisa comparar com o protótipo, liste-os em `steps`. Cada etapa roda depois da primeira captura, na ordem, e gera `smoke-results/screens/<tela>-<etapa>--<viewport>.png` com o relatório dela:
+
+```js
+steps: [
+  {
+    name: 'imprimir-etiquetas',            // sufixo dos arquivos
+    title: 'Painel Imprimir etiquetas',    // título no resumo
+    run: async (page, expect) => {
+      const button = page.getByText(/^Imprimir etiquetas/).first();
+      if (!(await button.isVisible())) return 'sem etiquetas para imprimir';  // etapa pulada
+      await button.click();
+      await expect(page.getByText(/4 por folha/).first()).toBeVisible();
+      return true;                          // capturar este estado
+    },
+  },
+],
+```
+
+Quando `run` devolve um texto em vez de `true`, a etapa não falha: o resumo mostra "Etapa não exibida neste ambiente" com o motivo. Use isso só quando faltam dados no ambiente (por exemplo, nenhum envio pendente), nunca para esconder erro da tela. A etapa não pode gravar nada que mude dados reais: abra o painel, mas não confirme a impressão.
+
+### Telas com spec
+
+| Spec | Tela | Estados capturados |
+| --- | --- | --- |
+| `home` | Início | tela |
+| `sign-in` | Login | tela |
+| `marketplace-integration-mercadolivre` | Integração Mercado Livre | tela |
+| `display-conferencia` | Display de conferência (ui-ppc#19) | lista de pedidos, painel "Imprimir etiquetas" (quando há envio pendente), aviso de código não reconhecido (quando o leitor do Mercado Livre está ativo) |
+
 ## Credenciais
 
 `SMOKE_ADMIN_USERNAME` / `SMOKE_ADMIN_PASSWORD`, ou `PLAYWRIGHT_SESSION_JSON` (`{"username","password"}` ou um storageState do Playwright). Ficam no cofre de credenciais e nos secrets do repositório. Sem elas, o smoke falha com mensagem explícita.
