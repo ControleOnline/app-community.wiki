@@ -129,7 +129,7 @@ flowchart TD
 | Destino | URL |
 | --- | --- |
 | Catálogo de fluxos | [Smoke-Test-Flows](Smoke-Test-Flows) |
-| Skill canônica | [agents-mcp smoke-test-flows.md](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/smoke-test-flows.md) |
+| Skill canônica | [agents-brain-community smoke-test-flows.md](https://github.com/ControleOnline/agents-brain-community/blob/d9e6bbfc957bf88888341e8bdc589d99419fe0e4/agents/skills/shared/quality/smoke-test-flows.md) |
 | ui-tests (repo) | https://github.com/ControleOnline/ui-tests |
 | ui-tests (wiki) | https://github.com/ControleOnline/ui-tests/wiki |
 | Issue #602 | https://github.com/ControleOnline/app-community/issues/602 |

@@ -11,7 +11,7 @@ Um spec por tela do Manager, **sem mocks e sem build**: o navegador headless abr
 | Documentador | Para gerar a captura atual da página da tela na wiki de ajuda. | dev ou staging |
 | DevOps (job `3 · Staging browser tests`) | Todas as telas, depois que o job `2 · Web` publica o staging. O resultado libera o production-gate. | staging |
 
-Os endereços dos ambientes ficam no job `1 · Configure` do `deploy.yml` e na configuração do agents-mcp (`naming.services.dev_app_url`, `naming.services.staging_app_url`, `naming.services.screen_smoke`). O runner **recusa qualquer host que não seja o dev ou o staging declarados** (ou loopback), então nunca roda contra produção.
+Os endereços dos ambientes ficam no job `1 · Configure` do `deploy.yml` e na configuração do agents-brain-community (`naming.services.dev_app_url`, `naming.services.staging_app_url`, `naming.services.screen_smoke`). O runner **recusa qualquer host que não seja o dev ou o staging declarados** (ou loopback), então nunca roda contra produção.
 
 ## Como rodar uma tela
 

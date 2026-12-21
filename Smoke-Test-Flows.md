@@ -2,7 +2,7 @@
 
 Espelho técnico do catálogo canônico de **fluxos de negócio** usados em smoke tests no ecossistema ControleOnline.
 
-**Fonte canônica (agents-mcp):** [smoke-test-flows.md](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/smoke-test-flows.md)
+**Fonte canônica (agents-brain-community):** [smoke-test-flows.md](https://github.com/ControleOnline/agents-brain-community/blob/d9e6bbfc957bf88888341e8bdc589d99419fe0e4/agents/skills/shared/quality/smoke-test-flows.md)
 
 Alterações no catálogo só por solicitação humana explícita. Agents não inventam novos fluxos.
 
@@ -32,7 +32,7 @@ Este índice é a porta de entrada humana e a fonte de associação do QA. Todo 
 | `logistica-entrega` | [ui-logistic](https://github.com/ControleOnline/ui-logistic/wiki) |
 | `relatorio-consulta` | [ui-report](https://github.com/ControleOnline/ui-report/wiki) |
 | `integracao-api` | [api-community — Fluxos de Smoke](https://github.com/ControleOnline/api-community/wiki/Fluxos-de-Smoke) |
-| `outros` | [Justificativa e fallback](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/smoke-test-flows.md#catálogo-oficial) |
+| `outros` | [Justificativa e fallback](https://github.com/ControleOnline/agents-brain-community/blob/d9e6bbfc957bf88888341e8bdc589d99419fe0e4/agents/skills/shared/quality/smoke-test-flows.md#catálogo-oficial) |
 
 O índice correspondente da API está em [api-community — Fluxos de Smoke](https://github.com/ControleOnline/api-community/wiki/Fluxos-de-Smoke). As duas páginas devem permanecer sincronizadas.
 
@@ -55,7 +55,7 @@ Para cada smoke de UI/browser, a evidência mínima é:
 
 Falta de prints por etapa, prints que não permitem reconstruir a jornada ou smoke sem fluxo declarado bloqueiam `agent:qa:accepted`.
 
-Relação com qualidade de código: [code-quality.md](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/code-quality.md) — evidência parcial bloqueia QA; manifesto deve permitir reconstruir a jornada.
+Relação com qualidade de código: [code-quality.md](https://github.com/ControleOnline/agents-brain-community/blob/master/agents/skills/controleonline/shared-quality-code-quality/SKILL.md) — evidência parcial bloqueia QA; manifesto deve permitir reconstruir a jornada.
 
 
 ## Fonte antiga não utilizada
@@ -139,11 +139,11 @@ Exemplos de smoke E2E devem apontar para uma página do índice central e declar
 
 | Destino | URL |
 | --- | --- |
-| Skill canônica (agents-mcp) | https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/smoke-test-flows.md |
-| code-quality | https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/code-quality.md |
-| Papel QA | https://github.com/ControleOnline/agents-mcp/blob/master/agents/roles/qa/agent.md |
+| Skill canônica (agents-brain-community) | https://github.com/ControleOnline/agents-brain-community/blob/d9e6bbfc957bf88888341e8bdc589d99419fe0e4/agents/skills/shared/quality/smoke-test-flows.md |
+| code-quality | https://github.com/ControleOnline/agents-brain-community/blob/master/agents/skills/controleonline/shared-quality-code-quality/SKILL.md |
+| Papel QA | https://github.com/ControleOnline/agents-brain-community/blob/master/agents/roles/qa/agent.md |
 | Wiki API — Fluxos de Smoke | https://github.com/ControleOnline/api-community/wiki/Fluxos-de-Smoke |
-| Issue de origem (hotfix visual) | https://github.com/ControleOnline/agents-mcp/issues/175 |
+| Issue de origem (hotfix visual) | https://github.com/ControleOnline/agents-brain-community/issues/175 |
 | Índice central da API | https://github.com/ControleOnline/api-community/wiki/Fluxos-de-Smoke |
 
 

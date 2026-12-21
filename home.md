@@ -49,7 +49,7 @@ Esta wiki é a porta de entrada técnica do `app-community`.
 | [Smoke helpers — device-configuracao](Smoke-Helpers-Device-Configuracao) | Biblioteca reutilizável: login ADMIN, DeviceConfig PDV/DISPLAY/PRINT, switchApp POS/PPC/CHECKOUT; `fluxo: device-configuracao`, flowchartIds [1] |
 | [Flowchart 1 — Venda / produção (E2E Smokes)](Flowchart-1-Venda-Producao-E2E-Smokes) | Programa de smokes E2E amarrados ao flowchart admin id=1 (`sales-production`): jornadas, app_type (domínio), manifesto e filhas (#601) |
 
-Espelho da skill: [agents-mcp smoke-test-flows.md](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/quality/smoke-test-flows.md).
+Espelho da skill: [agents-brain-community smoke-test-flows.md](https://github.com/ControleOnline/agents-brain-community/blob/d9e6bbfc957bf88888341e8bdc589d99419fe0e4/agents/skills/shared/quality/smoke-test-flows.md).
 
 ## Ambiente de desenvolvimento e CI
 
